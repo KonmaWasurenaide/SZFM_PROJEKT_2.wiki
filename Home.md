@@ -276,5 +276,6 @@ Ez biztosítja a szabad felhasználást, módosítást és terjesztést, megfele
 * Weboldal: [https://kusp.games/](https://kusp.games)
 * GitHub repo: [https://github.com/KonmaWasurenaide/SZFM_PROJEKT_2](https://github.com/KonmaWasurenaide/SZFM_PROJEKT_2)
 * AWS deploy dokumentáció: `Markdowns/AWSdocs/awsdoc.md`
+* Projekt vezetése KanBan: Trello
 
 ---

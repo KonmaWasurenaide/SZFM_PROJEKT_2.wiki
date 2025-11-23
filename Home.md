@@ -103,7 +103,7 @@ Nginx AWS-en automatikusan redirecteli 80 → 8080.
 
 Ennek részleteit a projekt tartalmazza itt:
 
-`Markdowns/AWSdocs/awsdoc.md`
+`/Markdowns/AWSdocs/awsdoc.md`
 
 Tartalma:
 
@@ -202,7 +202,7 @@ Az alábbiak a fejlesztési folyamat kronológiai összefoglalói.
 
   * WebSocket endpoints
 
-(A részletes kódszintű dokumentáció generálható a `WebDatabase` mappából.)
+(A részletes kódszintű dokumentáció (**javadoc**) generálható a `WebDatabase` mappából.)
 
 ---
 
@@ -248,6 +248,11 @@ Feladatok:
 * AI, NavMesh, Physics
 * WebGL és PC build készítés
 
+#### Részletesebben lásd:
+- https://github.com/KonmaWasurenaide/SZFM_PROJEKT_2/blob/main/Markdowns/UserStoryk/UserStory_KG.md
+- https://github.com/KonmaWasurenaide/SZFM_PROJEKT_2/blob/main/Markdowns/UserStoryk/UserStory_MZ.md
+- https://github.com/KonmaWasurenaide/SZFM_PROJEKT_2/blob/main/Markdowns/UserStoryk/UserStory_MZ%26KG.md
+
 ---
 
 ###  Web & DB & AWS Team
@@ -261,6 +266,10 @@ Feladatok:
 * Adatbázis kezelés
 * AWS deploy & szerverfelügyelet
 * API integrációk
+
+#### Részletesebben lásd: 
+- https://github.com/KonmaWasurenaide/SZFM_PROJEKT_2/blob/main/Markdowns/UserStoryk/UserStory_BA.md
+- https://github.com/KonmaWasurenaide/SZFM_PROJEKT_2/blob/main/Markdowns/UserStoryk/UserStory_FM.md
 
 ---
 

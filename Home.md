@@ -72,6 +72,8 @@ A projekt 3 fő komponensből áll:
 
 ---
 
+`Lásd: https://github.com/KonmaWasurenaide/SZFM_PROJEKT_2/blob/main/README.md`
+
 ##  3.1 Felhasználói oldal (kusp.games)
 
 A platform publikus felhasználói telepítése nem szükséges.
